@@ -4,9 +4,17 @@
 
 I'm a Software Engineering student from Culiacán, Mexico. I build full-stack applications from the database to the UI, with a focus on backend architecture, API design and relational databases.
 
-- 🔭 **Working on:** academic platforms, productivity tools and real-time sync systems
+- 🔭 **Side projects:** academic platforms, productivity tools and real-time sync systems
 - 🧠 **Focus:** backend architecture, scalable services and database optimization
 - 🤝 **Looking for:** software engineering projects and opportunities to collaborate
+
+---
+
+## 💼 What I'm Working On
+
+I currently work in **Data Intelligence at Grupo Premier**, where I focus on web development and system integrations. My day-to-day is coding modals, building and sending payloads between systems, and handling CORS and API communication. I also work on CRM integrations with Salesforce and Walcu, Zapier automations and virtual assistants.
+
+`JavaScript` `REST APIs` `JSON Payloads` `CORS` `Webhooks` `Salesforce` `Walcu CRM` `Zapier`
 
 ---
 
